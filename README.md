@@ -79,19 +79,3 @@ Rscript r/infraslow_lmm.R
   curves span +/-30 s. The recording-level inclusion flag requires at least
   ten accepted episodes of at least 240 s.
 
-The EMG detector and Welch helper can be exercised without animal data:
-
-```matlab
-addpath('tests'); smoke_test
-```
-
-## Release notes
-
-The detector is copied from the manuscript analysis. The sleep analyses were
-adapted to use only EMG-derived HR; therefore their outputs are **not identical
-to the manuscript's paired-signal comparison tables**. Quality gates are based
-only on EMG. Missing or insufficient episodes are reported as missing values
-or excluded by the stated gates, not silently replaced.
-
-This repository does not yet include a license. Choose one before publishing
-if you want to specify reuse permissions.
