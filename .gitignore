@@ -1,0 +1,11 @@
+# Input recordings and locally configured paths are not part of the release.
+/data/
+/recordings.csv
+/cache/
+/results/
+*.mat
+*.asv
+*.fig
+.DS_Store
+__pycache__/
+*.pyc
